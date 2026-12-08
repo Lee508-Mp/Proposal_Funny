@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>📝 Official Walk Questionnaire</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar"></div>
+
+<!-- Page 1: gate -->
+<section class="screen active">
+  <div class="card">
+    <div class="tag" id="fromLine"></div>
+    <div class="walkers">🚶‍♂️<span class="beat">💗</span>🚶‍♀️</div>
+    <h1 class="fancy" id="gateTitle"></h1>
+    <p id="gateSub"></p>
+    <div class="stamp">OFFICIAL</div>
+    <button class="btn" id="startBtn"></button>
+  </div>
+</section>
+
+<!-- Pages 2+: one question per page (filled by script.js) -->
+<section class="screen">
+  <div class="card"><div id="qbox"></div></div>
+</section>
+
+<!-- Last page: finale -->
+<section class="screen">
+  <div class="card">
+    <div class="big beat">🥳</div>
+    <h1 class="fancy" id="endTitle"></h1>
+    <img id="photo" alt="" hidden>
+    <p class="msg" id="finalMsg"></p>
+    <div class="sig fancy" id="sig"></div>
+    <div class="row">
+      <a class="btn" id="send" target="_blank" rel="noopener">Send my answers to Lee 💌</a>
+      <a class="btn alt" id="slow" target="_blank" rel="noopener">I need to think a bit 🤍</a>
+    </div>
+    <button class="btn alt" id="again">Replay 🔁</button>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
